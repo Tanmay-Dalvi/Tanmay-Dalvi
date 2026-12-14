@@ -32,7 +32,7 @@
 ## 🧑‍💻 About Me
 
 - 🎓 B.Tech in **Computer Science (AI/ML)** – G. H. Raisoni College of Engineering and Management, Pune  
-- 📈 CGPA: **9.27 / 10.0**
+- 📈 CGPA: **9.18 / 10.0**
 - 📊 Passionate about **data analysis, dashboards, and data-driven decision making**
 - 🧠 Interested in **Machine Learning, Business Intelligence, and Product Analytics**
 - 🌱 Currently improving: **Python for Data Science, SQL, and Advanced Analytics**
